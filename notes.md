@@ -18,7 +18,7 @@ Thank you Owen for *almost* onboarding me to your project on the a-carboxysome a
 
 
 
-## Verified facts and corrections
+**Verified Info**
 - Gly797 is the G of the I795-T796-G797 motif.
 - Biopython 1.88 reads author numbering for 8B12 (712-869); label numbering starts at 706.
 - Chain X has five real [IV]TG motifs, all ITG: 713, 724, 795, 806, 848.
