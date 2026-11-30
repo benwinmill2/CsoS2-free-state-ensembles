@@ -17,3 +17,11 @@ I was curious about the CsoS2 conformations but its disordered regions are a poo
 Thank you Owen for *almost* onboarding me to your project on the a-carboxysome and thank you CoC advising for having an electronic whiteboard displaying the research interests of the Head-Gordon lab @ Berkeley 
 
 
+
+## Verified facts and corrections
+- Gly797 is the G of the I795-T796-G797 motif.
+- Biopython 1.88 reads author numbering for 8B12 (712-869); label numbering starts at 706.
+- Chain X has five real [IV]TG motifs, all ITG: 713, 724, 795, 806, 848.
+- With the 60 assembly operators applied, all five show Thr OG1 near His79 ND1 and Thr N near Ala78 O (2.1-2.9 A). Only 724 and 806 have their partner in the deposited asymmetric unit.
+- Motif 713's OG1-ND1 distance (2.09 A) is strangely short
+- Entries covering 260-603 cannot contain any of the five motifs (earliest is 713), assuming PED numbering matches 8B12.
