@@ -25,3 +25,4 @@ Thank you Owen for *almost* onboarding me to your project on the a-carboxysome a
 - With the 60 assembly operators applied, all five show Thr OG1 near His79 ND1 and Thr N near Ala78 O (2.1-2.9 A). Only 724 and 806 have their partner in the deposited asymmetric unit.
 - Motif 713's OG1-ND1 distance (2.09 A) is strangely short
 - Entries covering 260-603 cannot contain any of the five motifs (earliest is 713), assuming PED numbering matches 8B12.
+- PED25955 (IDPForge, 604-839): residue index + 603 = 8B12 residue number (checked by sequence). Covers motifs 713, 724, 795, 806 (not 848). Bound-like fraction is not enriched at motif positions relative to arbitrary same-length windows (medians 2.5-3.2 A vs 2.8-3.2 A).
