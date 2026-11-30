@@ -1,0 +1,6 @@
+motif,motif_start,motif_end,window_start,window_end,window_seq,partner_chain,partner_copy,in_deposited_copy,d_ThrOG1_His79ND1,d_ThrN_Ala78O,d_ThrO_Ile80N
+ITG,713,715,712,718,RITGPGM,H,29,False,2.09,2.79,2.87
+ITG,724,726,721,729,TGLITGTPE,A,1,True,2.6,2.74,2.86
+ITG,795,797,792,800,RCHITGDDW,B,51,False,2.5,2.91,2.93
+ITG,806,808,803,811,NKHITGTAG,I,1,True,2.55,2.86,2.93
+ITG,848,850,845,853,GSKITGSSG,D,32,False,2.9,2.78,3.32
