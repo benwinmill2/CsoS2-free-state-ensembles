@@ -3,9 +3,9 @@
 A quantitative structural biology benchmark evaluating whether computational free-state ensembles of the intrinsically disordered carboxysome scaffold **CsoS2** pre-organize the bound backbone conformations of its conserved C-terminal `[IV]TG` hooks observed in cryo-EM structure **8B12**.
 
 ## Background & Research Question
-CsoS2 (`UniProt: O05041`, `DisProt: DP02995`) is an intrinsically disordered protein (IDP) essential for α-carboxysome assembly and size regulation. In cryo-EM structure `8B12` (Chain X), C-terminal segments of CsoS2 bind CsoS1A shell hexamers via conserved `ITG` motifs (`I713`, `I724`, `I795`, `I806`, and `I848`), forming conserved hydrogen bonds with shell residues `Ala78`, `His79`, and `Ile80`.
+CsoS2 (`UniProt: O05041`, `DisProt: DP02995`) is an intrinsically disordered protein essential for α-carboxysome assembly and size regulation. In cryo-EM structure `8B12` (Chain X), C-terminal segments of CsoS2 bind CsoS1A shell hexamers via conserved `ITG` motifs (`I713`, `I724`, `I795`, `I806`, and `I848`), forming hydrogen bonds with shell residues `Ala78`, `His79`, and `Ile80`.
 
-**Research Question:** Do predicted free-state conformational ensembles from the Protein Ensemble Database (PED) pre-form the bound-like local geometry of these `ITG` hooks (**conformational selection**), or is the bound turn virtually absent until CsoS2 contacts the shell (**shell-templated induced fit**)? Secondarily, how do local motif sampling and global chain dimensions compare between physics-based coarse-grained models and ML ensemble generators?
+**Research Question:** Do predicted free-state conformational ensembles from the Protein Ensemble Database pre-form the bound-like local geometry of these `ITG` hooks (**conformational selection**), or is the bound turn virtually absent until CsoS2 contacts the shell (**shell-templated induced fit**)? Secondarily, how do local motif sampling and global chain dimensions vary between physics-based coarse-grained models and ML ensemble generators?
 
 ## Methods
 1. **Experimental Reference (`8B12`):** Extracted bound C-terminal CsoS2 fragments (Chain X) and defined motif windows (`motif ± 3` residues, clipped to resolved fragment boundaries: **7 residues** for `I713`; **9 residues** for `I724`, `I795`, and `I806`).
